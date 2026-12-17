@@ -1,5 +1,7 @@
 # Carrd Blog Template
 
+[Trail now](https://pk-blog-api.codemefinn.workers.dev/billing/subscribe)
+
 ## 1. Add a Post
 
 1. Open the `posts/` folder in your GitHub repository.
